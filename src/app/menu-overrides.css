@@ -1,0 +1,18 @@
+.menu-drawer{position:fixed;inset:0;background:#fff;color:var(--ink);z-index:20;transform:translateX(-100%);transition:transform .42s cubic-bezier(.76,0,.24,1);display:grid;grid-template-columns:50% 50%;overflow:hidden}
+.menu-drawer.is-open{transform:translateX(0)}
+.drawer-menu-panel{padding:39px 4.4vw 28px;display:flex;flex-direction:column;min-height:100vh;background:#fff}
+.drawer-model-panel{background:#f1f1f4;overflow:auto;padding:74px 7vw 90px 12vw;display:grid;align-content:start;gap:34px}
+.drawer-top{display:flex;justify-content:space-between;align-items:center;font:500 10px var(--mono);letter-spacing:.13em}
+.drawer-close{border:0;background:transparent;color:var(--ink);font-size:32px;font-weight:200;line-height:.8}
+.drawer-nav{display:grid;gap:10px;margin-top:11vh}
+.drawer-nav a{display:flex;justify-content:space-between;align-items:center;text-decoration:none;font:400 clamp(27px,2.5vw,42px)/1.05 var(--condensed);letter-spacing:-.025em;padding:17px 18px}
+.drawer-nav a.is-selected{background:#f1f1f2;border-radius:13px}
+.drawer-nav a span{font:400 30px var(--sans);line-height:1}
+.drawer-foot{margin-top:auto;border-top:1px solid var(--line);padding-top:15px;display:flex;justify-content:space-between;color:#8b8c92;font:500 10px var(--mono);letter-spacing:.1em}
+.drawer-model{display:block;text-decoration:none;padding:0 0 2px}
+.drawer-model>div{display:flex;align-items:baseline;justify-content:space-between;padding:0 0 6px}
+.drawer-model strong{font:400 clamp(23px,2.4vw,38px)/1 var(--condensed);letter-spacing:-.025em}
+.drawer-model span{font:400 11px var(--sans);color:var(--muted)}
+.drawer-model img{display:block;width:100%;height:105px;object-fit:contain;mix-blend-mode:multiply;filter:saturate(.85);transition:transform .25s ease}
+.drawer-model:hover img{transform:scale(1.04)}
+@media(max-width:767px){.menu-drawer{grid-template-columns:1fr}.drawer-model-panel{display:none}.drawer-menu-panel{padding:28px 20px}.drawer-nav{margin-top:10vh}.drawer-nav a{font-size:33px}.drawer-foot{font-size:8px;gap:10px}}

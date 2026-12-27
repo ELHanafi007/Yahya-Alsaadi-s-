@@ -1,0 +1,47 @@
+.visit .visit-location{font-size:15px;font-weight:550}
+.visit .visit-lead{max-width:37ch;font-size:clamp(17px,1.3vw,21px);line-height:1.48;color:#494d47}
+.visit-photo{margin:0}
+.visit-photo figcaption{text-align:right;margin-top:8px}.visit-photo a,.visit-strip a{text-decoration:underline;text-underline-offset:4px}
+.visit-strip,.contact-grid,.visit-address{padding:var(--section) var(--side)}
+.visit-strip{display:grid;grid-template-columns:1.15fr 1fr 1fr;gap:var(--section);background:white}
+.visit-strip h3{font-size:var(--title);font-weight:550}.visit-strip p{margin:12px 0 20px;max-width:35ch}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:var(--section)}
+.contact-options{display:grid;gap:16px}
+.contact-channel{display:grid;gap:16px;padding:clamp(24px,3vw,48px);background:white;border-radius:18px}
+.contact-channel strong{font-size:clamp(21px,2.5vw,42px);letter-spacing:-.035em;line-height:1.15;overflow-wrap:anywhere}
+.contact-channel span{font-size:15px;text-decoration:underline;text-underline-offset:4px}
+.contact-channel small{font-size:15px}.visit .phone-channel{background:#191c19;color:white}
+.visit-address{display:flex;align-items:center;justify-content:space-between;gap:24px;background:white}
+.visit-address p{margin-top:12px}
+@media(max-width:700px){.contact-grid,.visit-strip{grid-template-columns:1fr;gap:30px}.visit-address{align-items:flex-start;flex-direction:column}.contact-grid h1 br{display:none}.contact-grid h1 br::after{content:' '}.visit-photo{margin-top:20px}}
+
+.arrival{display:grid;grid-template-columns:minmax(0,42fr) minmax(0,58fr);background:#eeefea}
+.arrival-copy{padding:clamp(70px,8vw,135px) var(--side);align-self:center}
+.arrival .visit-location{margin-bottom:26px}.arrival .action{margin-top:28px}
+.arrival figure{position:relative;margin:0;min-height:420px}
+.arrival figure img{position:absolute;width:100%;height:100%;object-fit:cover;inset:0}
+.arrival figcaption{position:absolute;inset-inline-end:18px;bottom:18px;background:#191b19;color:white;padding:8px 12px;font-size:13px;border-radius:4px}
+.location-section{padding:var(--section) var(--side);background:#fafaf8;scroll-margin-top:70px}
+.location-section>header{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-bottom:26px}
+.location-section>header span{font-size:12px;letter-spacing:.05em;color:#555952}
+.location-layout{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(275px,1fr);border:1px solid var(--rule);background:white}
+.location-frame{position:relative;min-width:0;isolation:isolate;background:#e6e7e2;min-height:440px}
+.location-canvas{position:absolute;inset:0}
+.map-placeholder{position:absolute;inset:0;display:grid;align-content:center;justify-items:center;gap:12px;pointer-events:none;background:#e8e9e3}
+.map-placeholder a,.map-focus{pointer-events:auto}.map-placeholder a,.location-social{text-decoration:underline;text-underline-offset:4px}
+.location-pin{background:#191b19;color:white;padding:8px 10px;border-bottom:3px solid #a02d35;font:700 12px/1 sans-serif;letter-spacing:.09em}
+.location-pin:after{content:'';position:absolute;top:100%;left:calc(50% - 5px);border:5px solid transparent;border-top-color:#a02d35}
+.map-focus{position:absolute;top:12px;inset-inline-start:12px;background:#fff;color:#141614;padding:10px 14px;border:1px solid #ccc;border-radius:4px;cursor:pointer}
+[dir=rtl] .map-focus{inset-inline-start:auto;left:12px}
+.location-info{padding:clamp(24px,3vw,46px)}
+.location-info h3{font-size:clamp(24px,2.4vw,38px);letter-spacing:-.035em;line-height:1.1}
+.location-info address{font-style:normal;margin:12px 0 18px}
+.location-info h4{margin:22px 0 8px;padding-top:15px;border-top:1px solid var(--rule);font-size:15px}
+.location-info dl div{display:flex;justify-content:space-between;gap:12px}
+.location-info dd{margin:0;font-variant-numeric:tabular-nums}
+.location-phones{display:grid;justify-items:start}.location-phones a{padding:5px 0;font-variant-numeric:tabular-nums}
+.location-social{display:inline-block;margin-top:12px}
+.location-frame .maplibregl-ctrl-group button{width:40px;height:40px}
+@media(max-width:700px){.arrival,.location-layout{grid-template-columns:1fr}.arrival-copy{padding:46px var(--side) 32px}.arrival figure{min-height:0;aspect-ratio:1.75}.location-frame{min-height:350px}.location-section{padding-inline:clamp(16px,4vw,28px)}.location-info{padding:24px}.location-phones a{padding-block:9px}}
+.location-pin{opacity:0;transition:opacity .28s ease-out}.location-pin.arrived{opacity:1}
+@media(prefers-reduced-motion:reduce){.location-pin{transition:none}}

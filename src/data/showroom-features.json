@@ -1,0 +1,371 @@
+{
+  "sym-husky-200-adv": {
+    "title": "SYM HUSKY 200 ADV",
+    "body": "175 cc with a 810 mm seat and a 15 L fuel tank.",
+    "details": {
+      "Cooling": "Liquid",
+      "Transmission": "CVT"
+    }
+  },
+  "sym-husky-300-adv": {
+    "title": "SYM HUSKY 300 ADV",
+    "body": "278.3 cc with a 810 mm seat and a 16 L fuel tank.",
+    "details": {
+      "Cooling": "Liquid",
+      "Transmission": "CVT"
+    }
+  },
+  "sym-joyride-300": {
+    "title": "SYM Joyride 300",
+    "body": "278.3 cc with a 770 mm seat and a 11.5 L fuel tank.",
+    "details": {
+      "Cooling": "Liquid",
+      "Transmission": "CVT"
+    }
+  },
+  "sym-nht-200": {
+    "title": "SYM NHT 200",
+    "body": "183 cc with a 818 mm seat and a 11 L fuel tank.",
+    "details": {
+      "Cooling": "Liquid",
+      "Transmission": "6-speed"
+    }
+  },
+  "tailg-nova": {
+    "title": "TAILG NOVA",
+    "body": "2 kW electric scooter with a 72 V / 36 Ah sodium battery.",
+    "details": {
+      "Battery": "72 V / 36 Ah sodium",
+      "Claimed range": "Up to 100 km"
+    }
+  },
+  "tailg-d100": {
+    "title": "TAILG D100",
+    "body": "2 kW electric scooter with a 72 V / 35 Ah graphene battery.",
+    "details": {
+      "Battery": "72 V / 35 Ah graphene",
+      "Claimed range": "Up to 100 km"
+    }
+  },
+  "qjmotor-srt-450-rx": {
+    "title": "QJMOTOR SRT 450 RX",
+    "body": "A 450 cc touring twin with a 18 L tank and a six-speed gearbox.",
+    "details": {
+      "Seat height": "825 mm",
+      "Drive": "Chain"
+    }
+  },
+  "qjmotor-srt-600-x": {
+    "title": "QJMOTOR SRT 600 X",
+    "body": "554 cc · Adventure",
+    "details": {
+      "Maximum power": "47,5 ch à 8 500 tr/min",
+      "Fuel tank": "19,5 L",
+      "Seat height": "825 mm",
+      "Weight": "225 kg"
+    }
+  },
+  "royal-enfield-super-meteor-650": {
+    "title": "Royal Enfield Super Meteor 650",
+    "body": "Low-set riding position with a 648 cc twin.",
+    "details": {
+      "Maximum torque": "52.3 Nm",
+      "Displacement": "648 cc"
+    }
+  },
+  "royal-enfield-himalayan-450": {
+    "title": "Royal Enfield Himalayan 450",
+    "body": "The showroom advertised a Rally-equipped example with a crash bar and top-case rack. Photos show the manufacturer model.",
+    "details": {
+      "Maximum torque": "40 Nm",
+      "Displacement": "452 cc"
+    }
+  },
+  "tailg-d3000": {
+    "title": "TAILG D3000",
+    "body": "Electric motor · Scooter",
+    "details": {
+      "Battery": "Lithium",
+      "Claimed range": "Up to 110 km"
+    }
+  },
+  "qj-motor-nx-150": {
+    "title": "QJMOTOR NX 150",
+    "body": "149 cc · Scooter",
+    "details": {
+      "Fuel tank": "16 L",
+      "Seat height": "780 mm",
+      "Weight": "121 kg"
+    }
+  },
+  "qj-motor-svt-650x": {
+    "title": "QJMOTOR SVT 650 X",
+    "body": "645 cc · Adventure",
+    "details": {
+      "Maximum power": "76,1 ch (56 kW) à 9 000 tr/min",
+      "Fuel tank": "20 L",
+      "Weight": "238 kg"
+    }
+  },
+  "qj-motor-reale-150": {
+    "title": "QJMOTOR Reale 150",
+    "body": "150 cc · Scooter",
+    "details": {
+      "Maximum power": "≈ 16.05 ch à 8 500 tr/min",
+      "Fuel tank": "8 L",
+      "Seat height": "795 mm",
+      "Weight": "132 kg"
+    }
+  },
+  "sym-jet-x-125": {
+    "title": "SYM Jet X 125",
+    "body": "124.6 cc · Scooter",
+    "details": {
+      "Seat height": "770 mm",
+      "Weight": "128 kg"
+    }
+  },
+  "austin-force": {
+    "title": "Austin Force",
+    "body": "49 cc · Scooter",
+    "details": {
+      "Fuel tank": "6 L",
+      "Weight": "85kg"
+    }
+  },
+  "austin-ranger": {
+    "title": "Austin Ranger",
+    "body": "49 cc · Scooter",
+    "details": {
+      "Maximum power": "2,8 cv",
+      "Fuel tank": "6 L",
+      "Weight": "92kg"
+    }
+  },
+  "qj-motor-srt-600-sx": {
+    "title": "QJMOTOR SRT 600 SX",
+    "body": "554 cc · Adventure",
+    "details": {
+      "Maximum power": "41,2 kW à 8 250 tr/min (≈ 56 ch)",
+      "Fuel tank": "20,5 L",
+      "Seat height": "805 mm",
+      "Weight": "220 kg"
+    }
+  },
+  "sym-jet-14": {
+    "title": "SYM Jet 14",
+    "body": "49.46 cc · Scooter",
+    "details": {
+      "Seat height": "813 mm",
+      "Weight": "119 kg"
+    }
+  },
+  "tailg-d90": {
+    "title": "TAILG D90",
+    "body": "Électrique · Scooter",
+    "details": {}
+  },
+  "qj-motor-rks-125": {
+    "title": "QJMOTOR RKS 125",
+    "body": "125 cc · Naked",
+    "details": {
+      "Maximum power": "8,4 kW à 8 500 tr/min",
+      "Fuel tank": "16 L",
+      "Weight": "132 kg"
+    }
+  },
+  "austin-st-max-200-sans-abs": {
+    "title": "Austin ST-Max 200",
+    "body": "175 cc · Scooter",
+    "details": {
+      "Maximum power": "15 ch",
+      "Fuel tank": "13 L",
+      "Weight": "125 kg"
+    }
+  },
+  "royal-enfield-guerrilla-450": {
+    "title": "Royal Enfield Guerrilla 450",
+    "body": "452 cc · Naked",
+    "details": {
+      "Maximum power": "40 ch (29,44 kW) à 8.000 tours/minute",
+      "Fuel tank": "11 L",
+      "Seat height": "780 mm",
+      "Weight": "173 kg à sec - 184 kg en ordre de marche"
+    }
+  },
+  "austin-rebecca": {
+    "title": "Austin Rebecca",
+    "body": "49 cc · Scooter",
+    "details": {
+      "Weight": "73kg"
+    }
+  },
+  "austin-rebecca-s": {
+    "title": "Austin Rebecca S",
+    "body": "49 cc · Scooter",
+    "details": {
+      "Weight": "92 kg"
+    }
+  },
+  "kawasaki-versys-650": {
+    "title": "Kawasaki Versys 650",
+    "body": "649 cc · Adventure",
+    "details": {
+      "Maximum power": "49,0 kW (67 ch) / 8 500 tr/min",
+      "Seat height": "845 mm",
+      "Weight": "219 kg"
+    }
+  },
+  "benelli-180s": {
+    "title": "Benelli 180S",
+    "body": "175.3 cc with electronic injection and a six-speed gearbox.",
+    "details": {
+      "Fuel system": "EFI",
+      "Transmission": "6-speed"
+    }
+  },
+  "benelli-trk-502x": {
+    "title": "Benelli TRK 502 X",
+    "body": "500 cc with electronic injection and a six-speed gearbox.",
+    "details": {
+      "Fuel system": "EFI",
+      "Transmission": "6-speed"
+    }
+  },
+  "sym-nhr-200": {
+    "title": "SYM NH-R 200",
+    "body": "The dealer lists the SYM NH-R 200. The Moroccan distributor describes the SYM NHR 210 with a 183 cc engine. Confirm the version with the showroom.",
+    "details": {
+      "Distributor designation": "SYM NHR 210",
+      "Fuel tank": "14 L"
+    }
+  },
+  "sym-nhr-300": {
+    "title": "SYM NH-R 300",
+    "body": "The dealer lists the SYM NH-R 300. The Moroccan distributor describes the SYM NHR 310 with a 278 cc engine. Confirm the version with the showroom.",
+    "details": {
+      "Distributor designation": "SYM NHR 310",
+      "Fuel tank": "14 L"
+    }
+  },
+  "sym-nhx-125": {
+    "title": "SYM NHX 125",
+    "body": "A five-speed roadster with a 124.1 cc engine and 17-inch wheels.",
+    "details": {
+      "Front brake": "288 mm disc",
+      "Rear brake": "222 mm disc"
+    }
+  },
+  "yadea-owin": {
+    "title": "YADEA Owin",
+    "body": "A lithium iron phosphate battery supplies the 2.8 kW electric motor.",
+    "details": {
+      "Battery": "72 V / 30 Ah LFP",
+      "Claimed range": "65–70 km"
+    }
+  },
+  "austin-gtr-125": {
+    "title": "Austin GTR 125",
+    "body": "A compact roadster with a digital instrument panel.",
+    "details": {
+      "Lighting": "LED",
+      "Instrument panel": "Digital"
+    }
+  },
+  "voge-300r": {
+    "title": "VOGE 300R",
+    "body": "An exposed steel frame, 780 mm seat and 292 cc single-cylinder engine.",
+    "details": {
+      "Front suspension": "Inverted fork",
+      "Wheelbase": "1360 mm"
+    }
+  },
+  "yamaha-nmax-125": {
+    "title": "Yamaha NMAX 125",
+    "body": "Specifications and photographs refer to the 2025 NMAX 125. Confirm the showroom model year before visiting.",
+    "details": {
+      "Reference model year": "2025",
+      "Front tyre": "110/70-13"
+    }
+  },
+  "yamaha-nmax-155": {
+    "title": "Yamaha NMAX 155",
+    "body": "Specifications and photographs refer to the 2023 NMAX 155. Confirm the showroom model year before visiting.",
+    "details": {
+      "Reference model year": "2023",
+      "Front tyre": "110/70-13"
+    }
+  },
+  "voge-300acx": {
+    "title": "VOGE 300ACX",
+    "body": "A steel trellis frame carries a liquid-cooled single with a six-speed gearbox.",
+    "details": {
+      "Wheelbase": "1360 mm",
+      "Front fork travel": "119 mm"
+    }
+  },
+  "qjmotor-srk250r": {
+    "title": "QJMOTOR SRK250R",
+    "body": "A 249 cc four-valve single paired with an inverted fork and dual-channel ABS.",
+    "details": {
+      "Front disc": "300 mm",
+      "Rear disc": "240 mm"
+    }
+  },
+  "benelli-trk-502": {
+    "title": "Benelli TRK 502",
+    "body": "The road version of the TRK uses 17-inch alloy wheels.",
+    "details": {
+      "Front tyre": "120/70-17",
+      "Rear tyre": "160/60-17"
+    }
+  },
+  "qjmotor-srt800x": {
+    "title": "QJMOTOR SRT 800 X",
+    "body": "The X edition pairs a 19-inch spoked front wheel with a 17-inch rear.",
+    "details": {
+      "Front wheel": "19-inch spoked",
+      "Seat height": "835 mm"
+    }
+  },
+  "qjmotor-srt550x": {
+    "title": "QJMOTOR SRT 550 X",
+    "body": "A 19.5-litre tank and 140 mm of front suspension travel equip the SRT 550 X for touring.",
+    "details": {
+      "Seat height": "795 mm",
+      "Front wheel": "19-inch"
+    }
+  },
+  "qjmotor-srv300": {
+    "title": "QJMOTOR SRV 300",
+    "body": "A compact V-twin cruiser with a six-speed transmission and a 15-inch rear wheel.",
+    "details": {
+      "Wheelbase": "1400 mm",
+      "Drive": "Chain"
+    }
+  },
+  "sym-maxsym-tl500": {
+    "title": "SYM Maxsym TL 500",
+    "body": "Biker House featured a used TL 500. These studio views show the reference model.",
+    "details": {
+      "Transmission": "Automatic CVT",
+      "Front brake": "Two 275 mm discs"
+    }
+  },
+  "sym-symphony-st200": {
+    "title": "SYM Symphony ST 200",
+    "body": "Manufacturer reference for the Symphony ST 200. Confirm the year and condition of any used example.",
+    "details": {
+      "Front tyre": "110/70-16",
+      "Seat height": "800 mm"
+    }
+  },
+  "bmw-r1300gs-2024": {
+    "title": "BMW R 1300 GS 2024",
+    "body": "Biker House advertised a used 2024 bike with GIVI equipment. The photos illustrate the model. See the showroom listing for the actual bike.",
+    "details": {
+      "Advertised mileage": "16,000 km",
+      "Equipment": "GIVI accessories"
+    }
+  }
+}

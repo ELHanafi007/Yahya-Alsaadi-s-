@@ -1,0 +1,4 @@
+.detail-breadcrumb{padding-top:82px}
+body:has(.configurator-page)>.site-header{display:none}
+
+@media(max-width:600px){.detail-breadcrumb{padding-top:20px}}

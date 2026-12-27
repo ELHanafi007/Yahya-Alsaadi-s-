@@ -1,0 +1,73 @@
+.catalogue{--paper:#efefeb;--text:#141614;--radius:18px}
+.collection-intro,.collection-foot{position:relative;padding:48px var(--side) 26px}
+.collection-intro h1{font-size:clamp(42px,5.4vw,86px);font-weight:650;letter-spacing:-.055em;line-height:1.08;margin:22px 0 8px}
+.collection-intro h1 span{color:#a02d35}
+.collection-intro p{font-size:var(--value)}
+.collection-intro .showroom{position:absolute;right:var(--side);bottom:28px;text-decoration:underline}
+.catalogue .catalog-layout{width:auto;margin:18px var(--side) 0;padding:28px 0 80px;display:grid;grid-template-columns:minmax(174px,21%) minmax(0,1fr);gap:var(--space);border-top:1px solid #c6c7c2;align-items:start}
+.catalogue .models-area{min-width:0}
+.catalogue .collection-count{font-size:var(--title);font-weight:550}
+.catalogue .catalog-toolbar{margin:8px 0 20px;padding:0;min-height:36px}
+.catalogue .motorcycle-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--section) var(--space)}
+.catalogue .motorcycle-grid.is-compact .bike dl,.catalogue .motorcycle-grid.is-compact .bike-attributes{display:none}
+.catalogue .filter-sidebar{position:static;background:transparent;border:0;padding:0;display:block}
+.catalogue .filter-sidebar .dark-button{background:#1c211f;color:white;padding:8px 12px}
+.catalogue .mobile-filter,.catalogue dialog:not([open]){display:none}
+.catalogue dialog{margin:auto;padding:26px;border:0;border-radius:16px;max-width:min(450px,94vw);width:100%;max-height:88svh;color:var(--text);background:white}
+.catalogue dialog::backdrop{background:#1119}
+.catalogue .close-sheet{display:block;margin:0 0 18px auto;padding:6px}
+.catalogue .spec-sheet dl div{padding:12px 0;border-bottom:1px solid #ddd}.spec-sheet dt{color:#555}.spec-sheet a{display:inline-block;margin-top:18px;text-decoration:underline}
+.collection-foot{display:flex;gap:20px;background:#161916;color:white;align-items:center}.collection-foot a{margin-left:auto}
+.catalogue .bike h3{font-weight:600;letter-spacing:-.025em}
+@media(min-width:1770px){.catalogue .motorcycle-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:999px){.catalogue .catalog-layout{display:block}.catalogue .catalog-layout>.filter-sidebar{display:none}.catalogue .mobile-filter{display:flex;position:sticky;top:0;z-index:4;width:100%;margin-bottom:24px}.catalogue .filter-sheet .action{margin-top:20px;width:100%}}
+@media(max-width:640px){.catalogue .motorcycle-grid{grid-template-columns:1fr}.collection-intro{padding-top:28px}.collection-intro .showroom{display:inline-block;position:static;margin-top:16px}.collection-foot{flex-wrap:wrap}.catalogue .catalog-toolbar{flex-wrap:wrap}.catalogue .catalog-controls{margin-left:auto}}
+body:has(.catalogue) .desktop-nav{display:none}
+.catalogue .filter-options label{min-height:34px}
+
+.catalogue .facet-panel {
+  background: #fafaf7;
+  border: 1px solid #d1d1ca;
+  border-radius: 16px;
+  padding-inline: clamp(12px, 1.25vw, 22px);
+  overflow: hidden;
+}
+.facet-section + .facet-section { border-top: 1px solid #dadbd4 }
+.facet-title, .facet-reset {
+  display: flex; align-items: center; width: 100%; gap: 8px;
+  text-align: start; min-height: 58px; color: #222621;
+}
+.facet-title { font-size: 19px; font-weight: 600; letter-spacing: -.025em }
+.facet-title i {
+  position: relative; margin-inline-start: auto; width: 22px; height: 22px;
+  border: 1px solid #d1d2ca; border-radius: 50%;
+}
+.facet-title i::before, .facet-title i::after {
+  content: ''; position: absolute; top: 50%; left: 50%; width: 8px; height: 1px;
+  background: currentColor; transform: translate(-50%, -50%);
+}
+.facet-title i::after { transform: translate(-50%, -50%) rotate(90deg); transition: transform .2s }
+.facet-title[aria-expanded=true] i::after { transform: translate(-50%, -50%) }
+.facet-title small { font: 12px var(--mono, monospace); color: #8a2833 }
+.facet-options:not([hidden]) { display: grid; gap: 4px; padding-bottom: 16px }
+.facet-choice {
+  position: relative; display: flex; align-items: center; gap: 9px; min-height: 48px;
+  padding: 5px 10px; border: 1px solid transparent; border-radius: 8px;
+  background: #f0f0ea; cursor: pointer; transition: background .18s, border-color .18s;
+}
+.facet-choice input { position: absolute; inset: 0; opacity: 0; width: 100%; height: 100%; margin: 0; cursor: pointer }
+.facet-choice img { width: 48px; height: 34px; object-fit: contain; mix-blend-mode: multiply }
+.facet-choice span { font-size: 16px; font-weight: 500 }
+.facet-choice small { margin-inline-start: auto; font: 12px var(--mono, monospace); color: #575c54 }
+.facet-choice:has(:checked) { border-color: #943340; background: #f4e8e7 }
+.facet-choice:has(:checked) small::before { content: '✓'; margin-inline-end: 4px; color: #822535 }
+.facet-choice:has(:focus-visible), .facet-title:focus-visible, .facet-reset:focus-visible { outline: 2px solid #882731; outline-offset: -2px }
+.facet-reset { border-top: 1px solid #dadbd4; min-height: 48px; font-size: 14px }
+.facet-reset span { margin-inline-start: auto }
+@media (hover:hover) { .facet-choice:hover { border-color: #8b8d82 } }
+@media (max-width:999px) {
+  .catalogue dialog.filter-sheet { margin: auto auto 0; border-radius: 20px 20px 0 0; padding: 18px 20px max(20px,env(safe-area-inset-bottom)); background: #fafaf7 }
+  .filter-sheet .facet-panel { padding-inline: 0; border: 0; border-radius: 0 }
+  .catalogue .filter-sheet .action { position: sticky; bottom: 0; justify-content: center }
+}
+@media (prefers-reduced-motion:reduce) { .facet-choice,.facet-title i::after { transition: none } }

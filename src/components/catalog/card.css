@@ -1,0 +1,42 @@
+.bike {
+  --inset: 32px;
+  --photo: clamp(168px, 15vw, 228px);
+  isolation: isolate; position: relative; min-width: 0; display: flex; flex-direction: column;
+  padding: 0 var(--inset) var(--inset);
+  transition: scale var(--motion) var(--ease);
+}
+.bike::before {
+  content: ''; position: absolute; inset: calc(var(--photo) * .66) 0 0;
+  border-radius: var(--radius); background: var(--surface); z-index: -1;
+  transition: box-shadow var(--motion) var(--ease);
+}
+.bike-photo { position:relative; height:var(--photo); display:block; border-radius:16px; }
+.bike-photo img { object-fit:contain; }
+.bike h3 { font-size:var(--title); line-height:calc(1.125em + 6px); margin-top:var(--space); }
+.bike-price, .bike dt { font-size:14px; line-height:21.75px; color:var(--subtle); }
+.bike-price { margin-top:calc(var(--micro) / 2); }
+.bike-attributes { display:flex; flex-wrap:wrap; gap:4px; margin-top:var(--micro); }
+.bike-attributes span { font-size:14px; line-height:21.75px; padding:1px 8px; background:var(--control); border-radius:14px; }
+.bike-attributes span:first-child { background:var(--text); color:white; }
+.bike dl { display:grid; gap:16px; padding-block:var(--space); }
+.bike dl div { display:flex; flex-direction:column-reverse; }
+.bike dd { font-size:var(--value); line-height:calc(1.125em + 6px); }
+.bike .bike-tech { align-self:flex-start; margin-top:auto; padding-block:var(--micro); }
+.bike-actions { display:flex; gap:var(--micro); margin-top:calc(var(--space) - var(--micro)); }
+.bike-actions .action { flex:1 0 auto; padding-inline:clamp(16px,1.8vw,28px); }
+.bike .bike-compare { display:flex; width:fit-content; align-items:center; gap:5px; cursor:pointer; min-height:44px; margin:calc(var(--micro) - 10px) 0 -10px; }
+.bike .control-box { width:18px; height:18px; border-radius:6px; }
+@media (hover:hover) and (pointer:fine) {
+  .bike:hover { scale:1.01; }
+  .bike:hover::before { box-shadow:0 14px 42px rgb(1 2 5 / 13%); }
+}
+@media (max-width:1159px), (min-width:1770px) {
+  .bike { --inset:24px; --photo:clamp(172px,16vw,204px); }
+}
+@media (max-width:759px) {
+  .bike { --inset:16px; --photo:clamp(156px,47vw,220px); }
+  .bike-actions { flex-direction:column; gap:8px; }
+}
+@media (min-width:760px) and (max-width:819px) {
+  .bike-actions { flex-direction:column; gap:8px; }
+}
