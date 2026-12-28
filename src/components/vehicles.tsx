@@ -1,7 +1,7 @@
 'use client';
 
 import Link from 'next/link';
-import { useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { cars, fullName, photo, vehicleName, showroom, type Car } from '@/data/cars';
 import { useText } from './navigation/language';
 import { Gallery } from './product/gallery';
@@ -140,6 +140,11 @@ function Card({ car }: { car: Car }) {
 export function Collection({ home = false }: { home?: boolean }) {
   const t = useText();
   const [filter, setFilter] = useState('all');
+  useEffect(() => {
+    if (home) return;
+    const type = new URLSearchParams(window.location.search).get('type');
+    if (type && cars.some(car => car.type === type)) setFilter(type);
+  }, [home]);
   const [pair, setPair] = useState<[Car, Car]>([cars[0], cars[1]]);
   const comparing = useRef<HTMLDialogElement>(null);
   const heading = t('The collection', 'مجموعة السيارات', 'La collection');

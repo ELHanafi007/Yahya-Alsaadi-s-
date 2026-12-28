@@ -1,0 +1,51 @@
+.finder,.answers {padding-block:clamp(64px,8vw,150px)}
+.finder h2,.answers h2,.focus h2 {margin-block:18px 40px}
+.finder>div {display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(12px,1.5vw,28px)}
+.finder a {position:relative;isolation:isolate;overflow:hidden;border-radius:14px;color:white;background:#101418;display:flex;flex-direction:column;justify-content:space-between;aspect-ratio:4/5;padding:7%}
+.finder img,.finder a:after {position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;transition:transform .85s cubic-bezier(.2,.65,.25,1)}
+.finder a:after {content:'';z-index:-1;background:linear-gradient(#070b105c,transparent 38%,#070b10da)}
+.finder a:is(:hover,:focus-visible) img {transform:scale(1.055)}
+.finder small {align-self:flex-start;letter-spacing:.15em;font-size:13px}
+.finder h3 {display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:clamp(22px,2vw,38px)}
+.finder span {transition:translate .35s}
+.finder a:hover span {translate:3px -3px}
+.focus {display:grid;grid-template-columns:54% 46%;background:#101418;color:white;align-items:center}
+.focus-image {align-self:stretch;position:relative;overflow:hidden;min-height:min(55vw,850px)}
+.focus-image img {position:absolute;width:100%;height:100%;object-fit:cover;animation:focusIn .8s cubic-bezier(.2,.65,.25,1)}
+.focus-copy {padding:clamp(42px,6vw,136px)}
+.focus .eyebrow {color:var(--gold)}
+.focus h2 {font-size:clamp(50px,6vw,126px)}
+.focus-nav {display:flex;gap:clamp(14px,2vw,40px);border-bottom:1px solid #ffffff36;flex-wrap:wrap}
+.focus-nav button {padding-block:12px;color:#bbbec1;border-bottom:2px solid transparent;transition:color .35s,border-color .35s}
+.focus-nav button[aria-pressed=true],.focus-nav button:hover {color:white;border-color:var(--gold)}
+.focus-description,.answers details p {font-size:clamp(16px,1.24vw,22px);line-height:1.75;margin-top:22px;max-width:50ch}
+.focus-description {color:#d8dbdd;min-height:7em}
+.answers {display:grid;grid-template-columns:38% 56%;gap:6%}
+.answers details {border-top:1px solid var(--line);padding-block:24px}
+.answers details:last-child {border-bottom:1px solid var(--line)}
+.answers summary {list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;font-weight:500;font-size:clamp(19px,1.6vw,32px)}
+.answers summary::-webkit-details-marker {display:none}
+.answers summary:after {content:'+';font:300 30px Showroom;transition:transform .32s}
+.answers details[open] summary:after {transform:rotate(45deg)}
+.answers details[open] p {animation:appear .42s both;color:#505659}
+@keyframes focusIn {from {opacity:.3;transform:scale(1.045)}to{opacity:1;transform:none}}
+@keyframes riseIn {from{translate:0 32px}to{translate:0 0}}
+@supports (animation-timeline:view()) {
+  @media(prefers-reduced-motion:no-preference) {
+    .finder a,.focus-copy,.landing .card,.answers details,.landing .portraits img {
+      animation:riseIn linear both;animation-timeline:view();animation-range:entry 0% entry 50%;
+    }
+    .finder a:nth-child(2),.landing .card:nth-child(2) {animation-range:entry 5% entry 60%}
+    .finder a:nth-child(3),.landing .card:nth-child(3) {animation-range:entry 10% entry 70%}
+  }
+}
+@media(max-width:850px){
+  .focus,.answers {display:block}
+  .focus-image {height:94vw;max-height:630px}
+  .focus-copy {padding:44px var(--edge) 56px}
+  .focus-description {min-height:0}
+  .focus-nav {font-size:14px}
+  .finder>div {grid-template-columns:1fr}
+  .finder a {aspect-ratio:1.55;padding:6%}
+  .finder h2,.answers h2,.focus h2 {margin-block:14px 26px}
+}
